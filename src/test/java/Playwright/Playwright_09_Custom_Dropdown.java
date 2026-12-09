@@ -121,8 +121,6 @@ public class Playwright_09_Custom_Dropdown {
         Assert.assertEquals(page.locator("//input[@id='job_id']/parent::span/following-sibling::span[@class='ant-select-selection-item']").textContent(),"Công nghệ thông tin");
         Thread.sleep(2000);
 
-
-
     }
     private void selectDropdownItem(String parentLocator, String childLocator, String textItem) throws InterruptedException {
         page.locator(parentLocator).click();
